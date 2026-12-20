@@ -1,0 +1,127 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHead from '../components/PageHead.astro';
+import Words from '../components/Words.astro';
+import Arrow from '../components/Arrow.astro';
+import Clip from '../components/Clip.astro';
+import { CONTACT_EMAIL, CONTACT_HREF, withBase } from '../config/site';
+
+const areas = [
+  { name: 'Machine learning', text: 'Train and evaluate execution models using video and robot action data.' },
+  { name: 'Robotics', text: 'Develop control software, teleoperation tools and simulations.' },
+  { name: 'Hardware', text: 'Design mechanisms, electronics and firmware with Total Kinematics.' },
+  { name: 'Operations', text: 'Coordinate data collection, prepare equipment and run trials.' },
+];
+---
+
+<Layout
+  title="Careers · Clove Robotics"
+  description="Clove Robotics is hiring across machine learning, robotics, hardware and operations."
+  og="careers"
+  ogAlt="Careers at Clove Robotics."
+>
+  <PageHead title="Careers at Clove">
+    <p>Clove Robotics is hiring across machine learning, robotics, hardware and operations.</p>
+  </PageHead>
+
+  <section class="footage" aria-label="Footage">
+    <div class="wrap">
+      <Clip name="bench" class="reveal" />
+    </div>
+  </section>
+
+  <section class="section" id="areas" aria-labelledby="areas-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="areas-title" class="h1 words"><Words text="Areas of work" /></h2>
+        <p class="muted reveal sub">Everyone at Clove is a member of technical staff.</p>
+      </div>
+      <ul class="areas">
+        {
+          areas.map((area, i) => (
+            <li class="reveal" style={`--d:${i * 50}ms`}>
+              <h3 class="h2">{area.name}</h3>
+              <p class="muted">{area.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section raised" id="builders" aria-labelledby="builders-title">
+    <div class="wrap split">
+      <h2 id="builders-title" class="h1 words"><Words text="What we look for" /></h2>
+      <div class="prose reveal">
+        <p class="lede">Show us a project you finished. It could be a model, a robot, a tool, a paper or a repair.</p>
+        <p class="muted">Describe your contribution and how you tested the result.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section apply" data-theme="dark" id="apply" aria-labelledby="apply-title">
+    <div class="wrap split">
+      <h2 id="apply-title" class="h1 words"><Words text="Apply by email" /></h2>
+      <div class="reveal">
+        <p class="lede">Include links to your work and tell us what you want to build next.</p>
+        <div class="links">
+          <a class="btn btn-solid" href={CONTACT_HREF}>{CONTACT_EMAIL} <Arrow out /></a>
+          <a class="btn btn-quiet" href={withBase('/about/')}>About Clove</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .footage :global(.clip) {
+    --clip-pad: var(--space-4);
+  }
+  .credit {
+    margin-top: var(--space-2);
+  }
+  .split {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: var(--space-5);
+    align-items: start;
+  }
+  .split > :last-child {
+    max-width: 60ch;
+  }
+  .sub {
+    margin-top: var(--space-3);
+    max-width: 30ch;
+  }
+  .areas li {
+    padding-block: var(--space-4);
+    border-top: 1px solid var(--line);
+  }
+  .areas li:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+  .areas p {
+    margin-top: var(--space-2);
+    max-width: 52ch;
+  }
+  .prose p + p {
+    margin-top: var(--space-3);
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: var(--space-4);
+  }
+  @media (max-width: 900px) {
+    .split {
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+  }
+  @media (max-width: 620px) {
+    .footage :global(.clip) {
+      aspect-ratio: 4 / 3;
+    }
+  }
+</style>
