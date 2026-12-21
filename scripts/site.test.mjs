@@ -145,7 +145,7 @@ test('footage is credited, clearly labeled illustrative, compliant, and starts f
       assert.deepEqual(files, expected, `${file}: each cut needs AV1 followed by H.264`);
       if (name === 'flight') {
         assert.equal(sources.match(/media="\(max-aspect-ratio: 4\/5\)"/g)?.length, 2);
-        assert.match(words, /Earth from orbit\s*Illustrative simulation/i);
+        assert.match(words, /banû · Hazardous-zone sensing\s*Illustrative simulation/i);
       }
     }
     if (videos.length) assert.match(words, /Illustrative simulation[\s\S]*1x/i, `${file}: footage without illustrative label and speed`);

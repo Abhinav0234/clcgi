@@ -73,10 +73,15 @@ export const PRINCIPLES = [
 /** Illustrative media in public/media, with the caption each clip carries. See public/media/CREDITS.md. */
 export const CLIPS = {
   flight: {
-    caption: 'Earth from orbit',
+    caption: 'banû · Hazardous-zone sensing',
     credit: 'Illustrative simulation',
-    alt: 'Original illustrative 3D simulation of Earth from orbit, the TK-1 humanoid walking in a dark studio, Hand-1 finger articulation, and starry orbital dawn.',
-    scenes: ['Earth from orbit', 'TK-1 locomotion', 'Dexterous manipulation', 'Orbital dawn'],
+    alt: 'Original illustrative 3D simulation of the banû Resku LiDAR and thermal sensor array, the TK-1 humanoid walking, Hand-1 finger articulation, and a Wiresharks offline security compute module.',
+    scenes: [
+      'banû · Hazardous-zone sensing',
+      'TK-1 locomotion',
+      'Dexterous manipulation',
+      'Wiresharks · Offline security compute',
+    ],
   },
   grasp: {
     caption: 'Hand-1 orbital grasp · Illustrative simulation · 1x',
