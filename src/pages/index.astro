@@ -6,7 +6,6 @@ import Arrow from '../components/Arrow.astro';
 import LoopRun from '../components/LoopRun.astro';
 import BodiesDiagram from '../components/BodiesDiagram.astro';
 import Companies from '../components/Companies.astro';
-import RingCrop from '../components/RingCrop.astro';
 import Stage from '../components/Stage.astro';
 import TKLockup from '../components/TKLockup.astro';
 import { DESCRIPTOR, PRINCIPLES, TAGLINE, withBase } from '../config/site';
@@ -85,8 +84,8 @@ import { DESCRIPTOR, PRINCIPLES, TAGLINE, withBase } from '../config/site';
         <p class="lede reveal">Two settings guide our research into tasks that require precise contact and recovery.</p>
       </div>
       <div class="pair">
-        <article class="place home field-clove reveal">
-          <RingCrop class="ring" ring="#f5f2ec" square="#f5f2ec" />
+        <article class="place home reveal" data-theme="dark">
+          <Clip name="home" fill />
           <div class="place-copy">
             <h3 class="h2">For the home</h3>
             <p>Clearing a table, loading a dishwasher and folding laundry.</p>
@@ -171,7 +170,7 @@ import { DESCRIPTOR, PRINCIPLES, TAGLINE, withBase } from '../config/site';
     border-radius: clamp(14px, 1.5vw, 24px);
     background: #050607;
   }
-  .space {
+  .place {
     --clip-pad: var(--space-4);
   }
   .scrim {
@@ -356,16 +355,8 @@ import { DESCRIPTOR, PRINCIPLES, TAGLINE, withBase } from '../config/site';
   .place-copy p {
     margin-top: var(--space-2);
   }
-  .home :global(.ring) {
-    position: absolute;
-    right: -4%;
-    bottom: -46%;
-    z-index: -1;
-    width: 78%;
-    max-width: none;
-  }
-  /* The clip's caption sits at the foot of the panel; the copy keeps the head. */
-  .space::after {
+  /* The clip's caption sits at the foot of each panel; the copy keeps the head. */
+  .place::after {
     content: '';
     position: absolute;
     inset: 0 0 46% 0;
@@ -373,11 +364,11 @@ import { DESCRIPTOR, PRINCIPLES, TAGLINE, withBase } from '../config/site';
     background: linear-gradient(to bottom, rgb(10 13 17 / 0.84), rgb(10 13 17 / 0.35) 55%, rgb(10 13 17 / 0));
     pointer-events: none;
   }
-  .space :global(.bar) {
+  .place :global(.bar) {
     padding-top: var(--space-6);
     background: linear-gradient(to top, rgb(10 13 17 / 0.92), rgb(10 13 17 / 0.5) 55%, rgb(10 13 17 / 0));
   }
-  .space :global(.toggle) {
+  .place :global(.toggle) {
     background: rgb(10 13 17 / 0.45);
     -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);

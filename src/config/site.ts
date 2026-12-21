@@ -82,6 +82,10 @@ export const CLIPS = {
       'TK1 · Locomotion',
     ],
   },
+  home: {
+    caption: 'TK1 kitchen carry · Illustrative simulation · 1x',
+    alt: 'Original illustrative 3D simulation of the TK1 humanoid walking through a sunlit kitchen carrying a stack of white ceramic plates.',
+  },
   grasp: {
     caption: 'TK Hand1 orbital grasp · Illustrative simulation · 1x',
     alt: 'Original illustrative 3D simulation of the TK Hand1 tendon-driven robotic hand articulating in orbit above Earth.',
