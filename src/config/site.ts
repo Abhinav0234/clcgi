@@ -75,12 +75,11 @@ export const CLIPS = {
   flight: {
     caption: 'banû · Hazardous-zone sensing',
     credit: 'Illustrative simulation',
-    alt: 'Original illustrative 3D simulation of the banû Resku top-down LiDAR spatial scan, the TK-1 humanoid walking, Hand-1 finger articulation, and a Wiresharks autonomous security telemetry sphere.',
+    alt: 'Original illustrative 3D simulation of the banû Resku top-down LiDAR spatial scan, Hand-1 finger articulation, and the TK-1 humanoid walking.',
     scenes: [
       'banû · Hazardous-zone sensing',
-      'TK-1 locomotion',
       'Dexterous manipulation',
-      'Wiresharks · Autonomous security',
+      'TK-1 locomotion',
     ],
   },
   grasp: {

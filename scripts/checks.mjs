@@ -160,12 +160,12 @@ await check('footage plays muted while on screen, pauses off screen, and its con
   return off.paused ? null : 'still playing off screen';
 });
 
-await check('hero film: the four scenes can be selected while paused and playback loops to the first', async () => {
+await check('hero film: the three scenes can be selected while paused and playback loops to the first', async () => {
   const page = await open('/', { viewport: phone, reducedMotion: 'reduce' });
   try {
     const shots = page.locator('.hero [data-shot]');
-    if (await shots.count() !== 4) return 'missing scenes';
-    for (const i of [1, 2, 3]) {
+    if (await shots.count() !== 3) return 'missing scenes';
+    for (const i of [1, 2]) {
       await shots.nth(i).click();
       await page.waitForFunction((index) => {
         const video = document.querySelector('.hero video');
