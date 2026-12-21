@@ -75,16 +75,16 @@ export const CLIPS = {
   flight: {
     caption: 'Earth from orbit',
     credit: 'Illustrative simulation',
-    alt: 'Original illustrative orbital simulation of Earth from orbit, a generic robotic manipulator arm, an orbital grasp sequence and orbital dawn.',
-    scenes: ['Earth from orbit', 'Orbital manipulator', 'Orbital capture', 'Orbital dawn'],
+    alt: 'Original illustrative 3D simulation of Earth from orbit, the TK-1 humanoid walking in a dark studio, Hand-1 finger articulation, and starry orbital dawn.',
+    scenes: ['Earth from orbit', 'TK-1 locomotion', 'Dexterous manipulation', 'Orbital dawn'],
   },
   grasp: {
-    caption: 'Orbital capture concept · Illustrative simulation · 1x',
-    alt: 'Original illustrative simulation of a generic robotic manipulator reaching for and grasping a modular orbital payload above Earth.',
+    caption: 'Hand-1 orbital grasp · Illustrative simulation · 1x',
+    alt: 'Original illustrative 3D simulation of the Hand-1 tendon-driven robotic hand articulating in orbit above Earth.',
   },
   bench: {
-    caption: 'Hardware motion carriage · Illustrative stock footage · Mixkit · 1x',
-    alt: 'Close-up of a precision electromechanical carriage and fan housing moving along a dark aluminum rail on a hardware bench.',
+    caption: 'Robotics hardware bench · Illustrative simulation · 1x',
+    alt: 'Original illustrative 3D simulation of the Hand-1 robotic hand and Glove-1 exoskeleton running a synchronized actuation test on a laboratory workbench.',
   },
 } as const;
 

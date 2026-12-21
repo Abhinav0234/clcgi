@@ -148,8 +148,9 @@ test('footage is credited, clearly labeled illustrative, compliant, and starts f
         assert.match(words, /Earth from orbit\s*Illustrative simulation/i);
       }
     }
-    if (videos.length) assert.match(words, /Illustrative (?:simulation|stock footage)[\s\S]*1x/i, `${file}: footage without illustrative label and speed`);
-    assert.match(words, /does not depict Clove Robotics hardware or facilities/, `${file}: no illustrative media disclaimer in footer`);
+    if (videos.length) assert.match(words, /Illustrative simulation[\s\S]*1x/i, `${file}: footage without illustrative label and speed`);
+    assert.match(words, /do not depict deployed flight hardware or physical facilities/, `${file}: no illustrative media disclaimer in footer`);
+    assert.match(words, /Solar System Scope/, `${file}: missing CC BY 4.0 Earth texture attribution in footer`);
   }
 });
 
