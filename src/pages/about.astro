@@ -17,12 +17,12 @@ const ways = [
 
 <Layout
   title="About · Clove Robotics"
-  description="Clove Robotics brings together research in visual feedback, robot design and security for tasks at home and in space."
+  description="Clove Robotics brings together research in visual feedback, robot design, security and sensing for tasks at home and in space."
   og="about"
   ogAlt="About Clove Robotics."
 >
   <PageHead title="We measure robots by what they finish.">
-    <p>Clove Robotics brings together robot learning, mechanical design and security.</p>
+    <p>Clove Robotics brings together robot learning, mechanical design, security and sensing.</p>
   </PageHead>
 
   <section class="section company" id="company" aria-labelledby="company-title">
@@ -68,6 +68,11 @@ const ways = [
           <h3 class="h2"><WiresharksMark />Wiresharks</h3>
           <p class="muted">Wiresharks develops security tools for models, robots and their networks.</p>
           <a class="link" href="https://wiresharks.tech" rel="noopener">wiresharks.tech <Arrow out /></a>
+        </article>
+        <article class="reveal" style="--d:240ms">
+          <h3 class="h2">Banu</h3>
+          <p class="muted">Banu builds sensor arrays and edge computing for firefighting, search and hazardous-zone mapping.</p>
+          <a class="link" href="https://buildbanu.vercel.app" rel="noopener">buildbanu.vercel.app <Arrow out /></a>
         </article>
       </div>
     </div>
@@ -155,7 +160,7 @@ const ways = [
   }
   .wings {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-5);
   }
   .wings article {

@@ -21,7 +21,7 @@ const cards = [
   { name: 'total-kinematics', title: 'Robotic platforms', line: 'CAD models and simulations from Total Kinematics.', tk: true },
   { name: 'about', title: 'We measure robots by what they finish.', line: 'Our research, engineering and principles.' },
   { name: 'careers', title: 'Careers at Clove', line: 'Hiring across machine learning, robotics, hardware and operations.' },
-  { name: 'companies', title: 'Companies', line: 'Total Kinematics, Wiresharks and banû.' },
+  { name: 'companies', title: 'Companies', line: 'Total Kinematics, Wiresharks and Banu.' },
   { name: 'brand', title: 'Brand', line: 'Clove Robotics logos, colour tokens and typography guidelines.' },
 ];
 // ONLY=companies draws one card and leaves the other files as they are.

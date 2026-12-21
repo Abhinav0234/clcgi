@@ -15,7 +15,7 @@ Clove Robotics            company and master brand: contracts, products, press
 ├── Wiresharks            the shield: security for Clove's models, robots and networks
 │   ├── Raptor                          autonomous cybersecurity agent
 │   └── Talon-1                         open-weight model that powers Raptor
-└── banû                  field sensing: sensor arrays and edge computing for hazardous work
+└── Banu                  field sensing: sensor arrays and edge computing for hazardous work
 ```
 
 Loop, Hearth and Apogee are working names. Clear each one for trademarks and domains before it appears on anything public.
@@ -53,16 +53,16 @@ Clove's security wing. It builds Raptor, an autonomous cybersecurity agent, and 
 - On wiresharks.tech and its share card, the endorsement reads "a [Clove wordmark] company": the wordmark file stands in for the typed word, at the 28px minimum.
 - Robot security is a design goal. Say what Wiresharks builds today; do not claim it protects any deployed robot until that is true.
 
-## banû
+## Banu
 
 A company under Clove. It builds ruggedized sensor arrays and edge-computing platforms for structural firefighting, tactical search operations and hazardous zone mapping. Site: buildbanu.vercel.app.
 
-- Always lowercase, with the circumflex: banû. Keep it lowercase at the start of a sentence.
+- No accent mark: Banu.
 - On its own site, endorse it with "a Clove company", the same as the others.
 
 ## The endorsement
 
-"a Clove company" goes on each company's own site and materials, never on cloverobots.com, where every page already says the company is Clove's. Lowercase a and company, capital C in Clove, at every size. Never "A Clove Robotics company", never set in capitals with CSS. Where space allows, the Clove wordmark file may stand in for the typed word. The announcement line for the merger is "Total Kinematics, Wiresharks and banû are joining Clove."
+"a Clove company" goes on each company's own site and materials, never on cloverobots.com, where every page already says the company is Clove's. Lowercase a and company, capital C in Clove, at every size. Never "A Clove Robotics company", never set in capitals with CSS. Where space allows, the Clove wordmark file may stand in for the typed word. The announcement line for the merger is "Total Kinematics, Wiresharks and Banu are joining Clove."
 
 ## Models: Loop
 

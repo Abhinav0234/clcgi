@@ -368,10 +368,19 @@ import { DESCRIPTOR, PRINCIPLES, TAGLINE, withBase } from '../config/site';
   .space::after {
     content: '';
     position: absolute;
-    inset: 0 0 50% 0;
+    inset: 0 0 46% 0;
     z-index: 1;
-    background: linear-gradient(to bottom, rgb(20 23 26 / 0.78), rgb(20 23 26 / 0));
+    background: linear-gradient(to bottom, rgb(10 13 17 / 0.84), rgb(10 13 17 / 0.35) 55%, rgb(10 13 17 / 0));
     pointer-events: none;
+  }
+  .space :global(.bar) {
+    padding-top: var(--space-6);
+    background: linear-gradient(to top, rgb(10 13 17 / 0.92), rgb(10 13 17 / 0.5) 55%, rgb(10 13 17 / 0));
+  }
+  .space :global(.toggle) {
+    background: rgb(10 13 17 / 0.45);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
   }
 
   #companies-title {

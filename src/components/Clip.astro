@@ -140,37 +140,22 @@ const scenes = 'scenes' in clip ? clip.scenes : [];
     border-color: #f5f2ec;
     background: rgb(245 242 236 / 0.12);
   }
-  /* A soft light on the opening horizon, and a deeper exposure behind type
-     as the bright cloud deck and manipulator enter the frame. */
+  /* Deeper exposure behind the centered hero type on brighter scenes (Banu LiDAR and TK1),
+     leaving the pure-black TK Hand1 scene untouched. */
   .lead {
-    --offset: 0%;
     background: black;
   }
-  .lead::before,
   .lead::after {
     content: '';
     position: absolute;
     inset: 0;
     z-index: 1;
     pointer-events: none;
-    transition: opacity 850ms ease;
-  }
-  .lead::before {
-    --horizon: calc(50% + max(12.15%, 6.85vw) + var(--offset));
-    background:
-      radial-gradient(ellipse 20% 15% at 84% var(--horizon), #fffceb 1%, #ffcb7b 6%, rgb(255 125 29 / 0.68) 19%, transparent 75%),
-      radial-gradient(ellipse 40% 40% at 84% var(--horizon), rgb(255 131 54 / 0.42), transparent 74%);
-    mix-blend-mode: screen;
-    opacity: 0;
-  }
-  .lead[data-scene="0"]::before {
-    opacity: 0;
-  }
-  .lead::after {
     background: linear-gradient(180deg, transparent 10%, rgb(1 5 10 / 0.66) 39%, rgb(1 5 10 / 0.62) 55%, transparent 84%);
     opacity: 0;
+    transition: opacity 850ms ease;
   }
-  .lead:is([data-scene="1"], [data-scene="2"])::after {
+  .lead:is([data-scene="0"], [data-scene="2"])::after {
     opacity: 1;
   }
   .lead .bar {
@@ -309,28 +294,6 @@ const scenes = 'scenes' in clip ? clip.scenes : [];
     }
     .lead::after {
       background: linear-gradient(180deg, transparent, rgb(1 5 10 / 0.68) 32%, rgb(1 5 10 / 0.64) 60%, transparent 88%);
-    }
-  }
-  @media (orientation: portrait), (max-height: 560px) {
-    .lead {
-      --offset: 6%;
-    }
-    .lead :is(.still, video) {
-      top: var(--offset);
-      mask-image: linear-gradient(transparent, black 12%);
-    }
-  }
-  @media (orientation: portrait) {
-    .lead::before {
-      --horizon: calc(59.6% + var(--offset));
-      background:
-        radial-gradient(ellipse 36% 10% at 84% var(--horizon), #fffceb, #ffbc71 6%, rgb(255 125 29 / 0.54) 19%, transparent 82%),
-        radial-gradient(ellipse 60% 19% at 84% var(--horizon), rgb(255 142 58 / 0.44), transparent 82%);
-    }
-  }
-  @media (orientation: portrait) and (max-height: 710px) {
-    .lead {
-      --offset: 12%;
     }
   }
   @media (max-height: 560px) and (orientation: landscape) {

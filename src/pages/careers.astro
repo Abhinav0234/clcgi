@@ -3,7 +3,6 @@ import Layout from '../layouts/Layout.astro';
 import PageHead from '../components/PageHead.astro';
 import Words from '../components/Words.astro';
 import Arrow from '../components/Arrow.astro';
-import Clip from '../components/Clip.astro';
 import { CONTACT_EMAIL, CONTACT_HREF, withBase } from '../config/site';
 
 const areas = [
@@ -23,12 +22,6 @@ const areas = [
   <PageHead title="Careers at Clove">
     <p>Clove Robotics is hiring across machine learning, robotics, hardware and operations.</p>
   </PageHead>
-
-  <section class="footage" aria-label="Footage">
-    <div class="wrap">
-      <Clip name="bench" class="reveal" />
-    </div>
-  </section>
 
   <section class="section" id="areas" aria-labelledby="areas-title">
     <div class="wrap split">
@@ -74,11 +67,8 @@ const areas = [
 </Layout>
 
 <style>
-  .footage :global(.clip) {
-    --clip-pad: var(--space-4);
-  }
-  .credit {
-    margin-top: var(--space-2);
+  #areas {
+    padding-top: var(--space-5);
   }
   .split {
     display: grid;
@@ -117,11 +107,6 @@ const areas = [
     .split {
       grid-template-columns: 1fr;
       gap: var(--space-4);
-    }
-  }
-  @media (max-width: 620px) {
-    .footage :global(.clip) {
-      aspect-ratio: 4 / 3;
     }
   }
 </style>

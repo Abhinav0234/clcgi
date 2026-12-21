@@ -145,7 +145,7 @@ test('footage is credited, clearly labeled illustrative, compliant, and starts f
       assert.deepEqual(files, expected, `${file}: each cut needs AV1 followed by H.264`);
       if (name === 'flight') {
         assert.equal(sources.match(/media="\(max-aspect-ratio: 4\/5\)"/g)?.length, 2);
-        assert.match(words, /banû · Hazardous-zone sensing\s*Illustrative simulation/i);
+        assert.match(words, /Banu · Hazardous-zone sensing\s*Illustrative simulation/i);
       }
     }
     if (videos.length) assert.match(words, /Illustrative simulation[\s\S]*1x/i, `${file}: footage without illustrative label and speed`);
@@ -162,7 +162,7 @@ test('Clove\'s own site never repeats the endorsement, and the companies link to
     assert.ok(page.html.includes(`href="${url}"`), `companies: no link to ${url}`);
     assert.ok(pages.find((p) => p.file === 'index.html').html.includes(`href="${url}"`), `home: no link to ${url}`);
   }
-  assert.match(text(pages.find((p) => p.file === 'index.html').html), /banû/);
+  assert.match(text(pages.find((p) => p.file === 'index.html').html), /Banu/);
 });
 
 test('Total Kinematics facts match its own site, with their honesty kept', () => {

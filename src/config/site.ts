@@ -22,7 +22,7 @@ export const NAV = [
 
 /** The one line of news in the bar above the title bar. */
 export const ANNOUNCE = {
-  text: 'Total Kinematics, Wiresharks and banû are joining Clove.',
+  text: 'Total Kinematics, Wiresharks and Banu are joining Clove.',
   /** The same news, short enough for a phone's width. */
   short: 'Three companies join Clove.',
   link: 'Companies',
@@ -48,7 +48,7 @@ export const COMPANIES = [
   },
   {
     id: 'banu',
-    name: 'banû',
+    name: 'Banu',
     what: 'Sensor arrays and edge computing for firefighting, search and hazardous-zone mapping.',
     href: 'https://buildbanu.vercel.app',
     site: 'buildbanu.vercel.app',
@@ -73,22 +73,18 @@ export const PRINCIPLES = [
 /** Illustrative media in public/media, with the caption each clip carries. See public/media/CREDITS.md. */
 export const CLIPS = {
   flight: {
-    caption: 'banû · Hazardous-zone sensing',
+    caption: 'Banu · Hazardous-zone sensing',
     credit: 'Illustrative simulation',
-    alt: 'Original illustrative 3D simulation of the banû Resku top-down LiDAR spatial scan, Hand-1 finger articulation, and the TK-1 humanoid walking.',
+    alt: 'Original illustrative 3D simulation of the Banu Resku top-down LiDAR spatial scan, TK Hand1 finger articulation, and the TK1 humanoid walking.',
     scenes: [
-      'banû · Hazardous-zone sensing',
-      'Dexterous manipulation',
-      'TK-1 locomotion',
+      'Banu · Hazardous-zone sensing',
+      'TK Hand1 · Dexterous manipulation',
+      'TK1 · Locomotion',
     ],
   },
   grasp: {
-    caption: 'Hand-1 orbital grasp · Illustrative simulation · 1x',
-    alt: 'Original illustrative 3D simulation of the Hand-1 tendon-driven robotic hand articulating in orbit above Earth.',
-  },
-  bench: {
-    caption: 'Robotics hardware bench · Illustrative simulation · 1x',
-    alt: 'Original illustrative 3D simulation of the Hand-1 robotic hand and Glove-1 exoskeleton running a synchronized actuation test on a laboratory workbench.',
+    caption: 'TK Hand1 orbital grasp · Illustrative simulation · 1x',
+    alt: 'Original illustrative 3D simulation of the TK Hand1 tendon-driven robotic hand articulating in orbit above Earth.',
   },
 } as const;
 
