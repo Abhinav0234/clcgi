@@ -35,7 +35,6 @@ const scenes = 'scenes' in clip ? clip.scenes : [];
             <path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="1.5" />
           </svg>
           <span data-scene-name>{clip.caption}</span>
-          {'credit' in clip && <span class="credit">{clip.credit}</span>}
         </>
       ) : clip.caption}
     </figcaption>
@@ -171,11 +170,6 @@ const scenes = 'scenes' in clip ? clip.scenes : [];
     font: 400 clamp(11px, 0.86vw, 14px)/1.3 var(--font-mono);
     letter-spacing: 0.1em;
   }
-  .credit::before {
-    content: '/';
-    margin-right: 16px;
-    opacity: 0.72;
-  }
   .timeline {
     display: none;
     pointer-events: auto;
@@ -266,9 +260,6 @@ const scenes = 'scenes' in clip ? clip.scenes : [];
       margin: 0;
       font-size: 10px;
       gap: 10px;
-    }
-    .credit::before {
-      margin-right: 10px;
     }
     .scroll {
       position: static;

@@ -74,7 +74,6 @@ export const PRINCIPLES = [
 export const CLIPS = {
   flight: {
     caption: 'Banu · Hazardous-zone sensing',
-    credit: 'Illustrative simulation',
     alt: 'Original illustrative 3D simulation of the Banu Resku top-down LiDAR spatial scan, TK Hand1 finger articulation, and the TK1 humanoid walking.',
     scenes: [
       'Banu · Hazardous-zone sensing',
@@ -83,11 +82,11 @@ export const CLIPS = {
     ],
   },
   home: {
-    caption: 'TK1 kitchen carry · Illustrative simulation · 1x',
+    caption: 'TK1 kitchen carry · 1x',
     alt: 'Original illustrative 3D simulation of the TK1 humanoid walking through a sunlit kitchen carrying a stack of white ceramic plates.',
   },
   grasp: {
-    caption: 'TK Hand1 orbital grasp · Illustrative simulation · 1x',
+    caption: 'TK Hand1 orbital grasp · 1x',
     alt: 'Original illustrative 3D simulation of the TK Hand1 tendon-driven robotic hand articulating in orbit above Earth.',
   },
 } as const;
